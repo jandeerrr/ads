@@ -399,7 +399,8 @@ footer strong {
 .whatsapp {
     position: fixed;
     right: 22px;
-    bottom: 22px;
+    bottom: 45%;        /* <-- Deixa o botão próximo ao meio vertical da tela */
+    transform: translateY(50%); /* Centraliza o próprio botão exatamente na linha da porcentagem */
     background: #25d366;
     color: #fff;
     width: 58px;
@@ -411,8 +412,9 @@ footer strong {
     font-size: 25px;
     text-decoration: none;
     box-shadow: 0 5px 20px #0008;
-    z-index: 10;
+    z-index: 9999;
 }
+
 
 /* RESPONSIVIDADE */
 
