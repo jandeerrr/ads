@@ -1,0 +1,663 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101010">
+
+<title>SUPREMA — PLAY SEM ANÚNCIOS</title>
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+
+<meta name="description" content="Conheça o SUPREMA: play sem anúncios para Android. Baixe o aplicativo diretamente.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101010;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 25px;
+}
+
+/* CABEÇALHO */
+
+header {
+    padding: 27px 0;
+    border-bottom: 1px solid #242424;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 30px;
+    font-weight: 900;
+    letter-spacing: 4px;
+}
+
+.logo img {
+    height: 35px;
+    width: auto;
+    object-fit: contain;
+}
+
+.logo span {
+    color: #ffffff;
+}
+
+.logo b {
+    color: #e11d48;
+    margin-left: -12px;
+}
+
+/* APRESENTAÇÃO */
+
+.hero {
+    min-height: 690px;
+    display: flex;
+    align-items: center;
+    padding: 70px 0;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.tag {
+    display: inline-block;
+    background: rgba(225, 29, 72, .12);
+    border: 1px solid rgba(225, 29, 72, .4);
+    color: #ff4166;
+    padding: 9px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.08;
+    font-weight: 900;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+h1 span {
+    color: #e11d48;
+}
+
+.description {
+    color: #bdbdbd;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 490px;
+    margin-bottom: 35px;
+}
+
+/* BOTÃO */
+
+.btn {
+    display: inline-block;
+    background: #e11d48;
+    color: white;
+    text-decoration: none;
+    padding: 19px 32px;
+    border-radius: 9px;
+    font-weight: 900;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: .3s;
+    box-shadow: 0 8px 30px rgba(225, 29, 72, .25);
+}
+
+.btn:hover {
+    background: #be123c;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(225, 29, 72, .4);
+}
+
+.small-text {
+    display: block;
+    color: #777;
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+/* CELULAR ILUSTRATIVO */
+
+.phone-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.phone-glow {
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: #e11d48;
+    filter: blur(130px);
+    opacity: .18;
+    border-radius: 50%;
+}
+
+.phone {
+    position: relative;
+    width: 260px;
+    height: 510px;
+    background: #050505;
+    border: 7px solid #343434;
+    border-radius: 38px;
+    padding: 15px;
+    box-shadow: 0 25px 80px rgba(0,0,0,.7);
+    overflow: hidden;
+}
+
+.phone-notch {
+    width: 85px;
+    height: 17px;
+    background: #050505;
+    border-radius: 20px;
+    margin: -15px auto 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.app-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 0 20px;
+}
+
+.app-logo {
+    font-size: 19px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.app-logo span {
+    color: #e11d48;
+}
+
+.app-icon {
+    width: 29px;
+    height: 29px;
+    background: #e11d48;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.video {
+    background: linear-gradient(135deg, #292929, #111111);
+    border-radius: 12px;
+    height: 135px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.video::before {
+    content: "";
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    background: #e11d48;
+    opacity: .18;
+    filter: blur(40px);
+}
+
+.play {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: #e11d48;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+    font-size: 22px;
+}
+
+.video-info {
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.video-sub {
+    font-size: 10px;
+    color: #888;
+    margin-bottom: 18px;
+}
+
+.video-row {
+    height: 65px;
+    background: #1b1b1b;
+    border-radius: 9px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px;
+}
+
+.mini-thumb {
+    width: 72px;
+    height: 48px;
+    background: linear-gradient(135deg, #4b1d2b, #252525);
+    border-radius: 6px;
+}
+
+.mini-lines {
+    flex: 1;
+}
+
+.mini-lines div {
+    height: 6px;
+    background: #444;
+    border-radius: 5px;
+    margin: 7px 0;
+}
+
+.phone-footer {
+    position: absolute;
+    bottom: 14px;
+    left: 15px;
+    right: 15px;
+    height: 36px;
+    border-top: 1px solid #292929;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: #e11d48;
+}
+
+/* BENEFÍCIOS */
+
+.benefits {
+    padding: 85px 0;
+    background: #151515;
+    border-top: 1px solid #222;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #999;
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.benefit {
+    background: #1d1d1d;
+    border: 1px solid #303030;
+    border-radius: 15px;
+    padding: 30px 25px;
+    transition: .3s;
+}
+
+.benefit:hover {
+    border-color: #e11d48;
+    transform: translateY(-5px);
+}
+
+.benefit-icon {
+    font-size: 32px;
+    margin-bottom: 18px;
+}
+
+.benefit h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.benefit p {
+    color: #999;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* CHAMADA FINAL */
+
+.final-cta {
+    padding: 95px 20px;
+    text-align: center;
+}
+
+.final-cta h2 {
+    font-size: clamp(30px, 5vw, 46px);
+    margin-bottom: 18px;
+}
+
+.final-cta h2 span {
+    color: #e11d48;
+}
+
+.final-cta p {
+    color: #aaa;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+/* RODAPÉ */
+
+footer {
+    border-top: 1px solid #252525;
+    padding: 30px 15px;
+    text-align: center;
+    color: #666;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+footer strong {
+    color: #e11d48;
+}
+
+/* WHATSAPP FLUTUANTE */
+
+.whatsapp {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    background: #25d366;
+    color: #fff;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    text-decoration: none;
+    box-shadow: 0 5px 20px #0008;
+    z-index: 10;
+}
+
+/* RESPONSIVIDADE */
+
+@media(max-width: 800px) {
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 50px;
+    }
+
+    .description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .phone {
+        width: 245px;
+        height: 480px;
+    }
+
+    .benefit-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 29px;
+    }
+}
+
+@media(max-width: 400px) {
+    h1 {
+        font-size: 40px;
+    }
+
+    .container {
+        padding: 0 18px;
+    }
+
+    .btn {
+        padding: 17px 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <div class="logo">
+            <img src="logo.png" alt="Logo SUPREMA">
+            <span>SUPREMA</span><b>.</b>
+        </div>
+    </div>
+</header>
+
+<main>
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+
+            <div>
+                <div class="tag">PLAY SEM ANÚNCIOS</div>
+
+                <h1>
+                    Sua experiência no
+                    <span>YouTube,</span>
+                    sem anúncios.
+                </h1>
+
+                <p class="description">
+                    Conheça o SUPREMA. Uma nova maneira
+                    de aproveitar seus vídeos favoritos,
+                    com uma experiência mais limpa
+                    e confortável.
+                </p>
+
+               <a href="suprema-sem-anuncio.apk" class="btn" download="suprema-sem-anuncio.apk">
+    ⬇ BAIXAR SUPREMA
+</a>
+
+
+                <span class="small-text">
+                    Disponível para Android
+                </span>
+            </div>
+
+            <div class="phone-area">
+                <div class="phone-glow"></div>
+
+                <div class="phone">
+                    <div class="phone-notch"></div>
+
+                    <div class="app-header">
+                        <div class="app-logo">
+                            SUPREMA<span>.</span>
+                        </div>
+                        <div class="app-icon">▶</div>
+                    </div>
+
+                    <div class="video">
+                        <div class="play">▶</div>
+                    </div>
+
+                    <div class="video-info">
+                        Explore seus vídeos favoritos
+                    </div>
+
+                    <div class="video-sub">
+                        Uma experiência mais confortável
+                    </div>
+
+                    <div class="video-row">
+                        <div class="mini-thumb"></div>
+                        <div class="mini-lines">
+                            <div></div>
+                            <div style="width:65%"></div>
+                        </div>
+                    </div>
+
+                    <div class="video-row">
+                        <div class="mini-thumb"></div>
+                        <div class="mini-lines">
+                            <div></div>
+                            <div style="width:75%"></div>
+                        </div>
+                    </div>
+
+                    <div class="video-row">
+                        <div class="mini-thumb"></div>
+                        <div class="mini-lines">
+                            <div></div>
+                            <div style="width:55%"></div>
+                        </div>
+                    </div>
+
+                    <div class="phone-footer">
+                        <span>⌂</span>
+                        <span>⌕</span>
+                        <span>▶</span>
+                        <span>◉</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="benefits">
+    <div class="container">
+
+        <h2 class="section-title">
+            Conheça uma nova experiência
+        </h2>
+
+        <p class="section-description">
+            Mais praticidade para aproveitar seus conteúdos.
+        </p>
+
+        <div class="benefit-grid">
+
+            <div class="benefit">
+                <div class="benefit-icon">▶</div>
+                <h3>Sem anúncios</h3>
+                <p>
+                    Aproveite seus vídeos com uma
+                    experiência sem interrupções
+                    publicitárias.
+                </p>
+            </div>
+
+            <div class="benefit">
+                <div class="benefit-icon">📱</div>
+                <h3>Para Android</h3>
+                <p>
+                    Uma experiência pensada para
+                    quem gosta de assistir vídeos
+                    pelo celular.
+                </p>
+            </div>
+
+            <div class="benefit">
+                <div class="benefit-icon">🔑</div>
+                <h3>Ativação simples</h3>
+                <p>
+                    Conheça nosso sistema de
+                    ativação por código e as
+                    opções de licença disponíveis.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="final-cta" id="conhecer">
+
+    <h2>
+        Baixe o <span>SUPREMA.</span>
+    </h2>
+
+    <p>
+        Instale no seu Android e conheça uma nova experiência.
+        <br>
+        PLAY SEM ANÚNCIOS.
+    </p>
+
+    <a
+        href="/downloads/suprema.apk"
+        class="btn"
+        download="SUPREMA.apk">
+        ⬇ BAIXAR APK AGORA
+    </a>
+
+</section>
+
+</main>
+
+<footer>
+    <strong>SUPREMA</strong> — PLAY SEM ANÚNCIOS.
+    <br>
+    © <span id="year"></span> SUPREMA. Todos os direitos reservados.
+    <br>
+    Aplicativo independente. Não afiliado ou endossado pelo YouTube ou Google.
+</footer>
+
+<a
+    class="whatsapp"
+    href="https://wa.me/5592991310087?text=Olá!%20Quero%20informações%20sobre%20o%20SUPREMA."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar pelo WhatsApp">
+    ☎
+</a>
+
+<script>
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
