@@ -8,7 +8,6 @@
 
 <title>SUPREMA — PLAY SEM ANÚNCIOS</title>
 <link rel="icon" type="image/x-icon" href="favicon.ico">
-
 <meta name="description" content="Conheça o SUPREMA: play sem anúncios para Android. Baixe o aplicativo diretamente.">
 
 <style>
@@ -18,13 +17,11 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
+html { scroll-behavior: smooth; }
 
 body {
     background: #101010;
-    color: #ffffff;
+    color: #fff;
     font-family: Arial, Helvetica, sans-serif;
     overflow-x: hidden;
 }
@@ -35,8 +32,6 @@ body {
     margin: auto;
     padding: 0 25px;
 }
-
-/* CABEÇALHO */
 
 header {
     padding: 27px 0;
@@ -58,16 +53,10 @@ header {
     object-fit: contain;
 }
 
-.logo span {
-    color: #ffffff;
-}
-
 .logo b {
     color: #e11d48;
     margin-left: -12px;
 }
-
-/* APRESENTAÇÃO */
 
 .hero {
     min-height: 690px;
@@ -85,8 +74,8 @@ header {
 
 .tag {
     display: inline-block;
-    background: rgba(225, 29, 72, .12);
-    border: 1px solid rgba(225, 29, 72, .4);
+    background: rgba(225,29,72,.12);
+    border: 1px solid rgba(225,29,72,.4);
     color: #ff4166;
     padding: 9px 15px;
     border-radius: 30px;
@@ -97,16 +86,14 @@ header {
 }
 
 h1 {
-    font-size: clamp(42px, 5vw, 65px);
+    font-size: clamp(42px,5vw,65px);
     line-height: 1.08;
     font-weight: 900;
     letter-spacing: -2px;
     margin-bottom: 25px;
 }
 
-h1 span {
-    color: #e11d48;
-}
+h1 span { color: #e11d48; }
 
 .description {
     color: #bdbdbd;
@@ -115,8 +102,6 @@ h1 span {
     max-width: 490px;
     margin-bottom: 35px;
 }
-
-/* BOTÃO */
 
 .btn {
     display: inline-block;
@@ -129,13 +114,14 @@ h1 span {
     font-size: 14px;
     letter-spacing: 1px;
     transition: .3s;
-    box-shadow: 0 8px 30px rgba(225, 29, 72, .25);
+    box-shadow: 0 8px 30px rgba(225,29,72,.25);
+    border: none;
+    cursor: pointer;
 }
 
 .btn:hover {
     background: #be123c;
     transform: translateY(-3px);
-    box-shadow: 0 12px 35px rgba(225, 29, 72, .4);
 }
 
 .small-text {
@@ -144,8 +130,6 @@ h1 span {
     font-size: 12px;
     margin-top: 18px;
 }
-
-/* CELULAR ILUSTRATIVO */
 
 .phone-area {
     display: flex;
@@ -182,8 +166,6 @@ h1 span {
     background: #050505;
     border-radius: 20px;
     margin: -15px auto 20px;
-    position: relative;
-    z-index: 2;
 }
 
 .app-header {
@@ -199,9 +181,7 @@ h1 span {
     letter-spacing: 2px;
 }
 
-.app-logo span {
-    color: #e11d48;
-}
+.app-logo span { color: #e11d48; }
 
 .app-icon {
     width: 29px;
@@ -214,25 +194,13 @@ h1 span {
 }
 
 .video {
-    background: linear-gradient(135deg, #292929, #111111);
+    background: linear-gradient(135deg,#292929,#111);
     border-radius: 12px;
     height: 135px;
     margin-bottom: 14px;
     display: flex;
     align-items: center;
     justify-content: center;
-    position: relative;
-    overflow: hidden;
-}
-
-.video::before {
-    content: "";
-    position: absolute;
-    width: 160px;
-    height: 160px;
-    background: #e11d48;
-    opacity: .18;
-    filter: blur(40px);
 }
 
 .play {
@@ -243,7 +211,6 @@ h1 span {
     display: flex;
     align-items: center;
     justify-content: center;
-    z-index: 1;
     font-size: 22px;
 }
 
@@ -273,13 +240,11 @@ h1 span {
 .mini-thumb {
     width: 72px;
     height: 48px;
-    background: linear-gradient(135deg, #4b1d2b, #252525);
+    background: linear-gradient(135deg,#4b1d2b,#252525);
     border-radius: 6px;
 }
 
-.mini-lines {
-    flex: 1;
-}
+.mini-lines { flex: 1; }
 
 .mini-lines div {
     height: 6px;
@@ -300,8 +265,6 @@ h1 span {
     justify-content: space-around;
     color: #e11d48;
 }
-
-/* BENEFÍCIOS */
 
 .benefits {
     padding: 85px 0;
@@ -324,7 +287,7 @@ h1 span {
 
 .benefit-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3,1fr);
     gap: 20px;
 }
 
@@ -357,29 +320,23 @@ h1 span {
     line-height: 1.7;
 }
 
-/* CHAMADA FINAL */
-
 .final-cta {
     padding: 95px 20px;
     text-align: center;
 }
 
 .final-cta h2 {
-    font-size: clamp(30px, 5vw, 46px);
+    font-size: clamp(30px,5vw,46px);
     margin-bottom: 18px;
 }
 
-.final-cta h2 span {
-    color: #e11d48;
-}
+.final-cta h2 span { color: #e11d48; }
 
 .final-cta p {
     color: #aaa;
     margin-bottom: 30px;
     line-height: 1.7;
 }
-
-/* RODAPÉ */
 
 footer {
     border-top: 1px solid #252525;
@@ -390,17 +347,13 @@ footer {
     line-height: 1.8;
 }
 
-footer strong {
-    color: #e11d48;
-}
-
-/* WHATSAPP FLUTUANTE */
+footer strong { color: #e11d48; }
 
 .whatsapp {
     position: fixed;
     right: 22px;
-    bottom: 15%;        /* <-- Deixa o botão próximo ao meio vertical da tela */
-    transform: translateY(50%); /* Centraliza o próprio botão exatamente na linha da porcentagem */
+    bottom: 15%;
+    transform: translateY(50%);
     background: #25d366;
     color: #fff;
     width: 58px;
@@ -412,16 +365,116 @@ footer strong {
     font-size: 25px;
     text-decoration: none;
     box-shadow: 0 5px 20px #0008;
-    z-index: 9999;
+    z-index: 999;
 }
 
+/* JANELA DE DOWNLOAD */
 
-/* RESPONSIVIDADE */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.85);
+    backdrop-filter: blur(7px);
+    z-index: 10000;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
 
-@media(max-width: 800px) {
-    .hero {
-        padding: 55px 0;
-    }
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal {
+    width: 100%;
+    max-width: 420px;
+    background: #191919;
+    border: 1px solid #383838;
+    border-radius: 20px;
+    padding: 32px 25px;
+    text-align: center;
+    box-shadow: 0 20px 80px #000;
+    animation: aparecer .3s ease;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.modal-icon {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 20px;
+    background: rgba(225,29,72,.15);
+    border: 1px solid rgba(225,29,72,.4);
+    color: #ff4166;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+}
+
+.modal h2 {
+    font-size: 25px;
+    margin-bottom: 13px;
+}
+
+.modal h2 span { color: #e11d48; }
+
+.modal p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.install-steps {
+    text-align: left;
+    background: #242424;
+    padding: 17px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.install-steps div {
+    font-size: 13px;
+    color: #ddd;
+    margin: 9px 0;
+    line-height: 1.5;
+}
+
+.install-steps strong { color: #fff; }
+
+.modal .btn {
+    display: block;
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+.btn-secondary {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    background: #303030;
+    color: #fff;
+    border: none;
+    border-radius: 9px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.modal-note {
+    color: #777 !important;
+    font-size: 11px !important;
+    margin-top: 15px;
+    margin-bottom: 0 !important;
+}
+
+@media(max-width:800px) {
+    .hero { padding: 55px 0; }
 
     .hero-content {
         grid-template-columns: 1fr;
@@ -439,27 +492,17 @@ footer strong {
         height: 480px;
     }
 
-    .benefit-grid {
-        grid-template-columns: 1fr;
-    }
+    .benefit-grid { grid-template-columns: 1fr; }
 
-    .section-title {
-        font-size: 29px;
-    }
+    .section-title { font-size: 29px; }
 }
 
-@media(max-width: 400px) {
-    h1 {
-        font-size: 40px;
-    }
+@media(max-width:400px) {
+    h1 { font-size: 40px; }
 
-    .container {
-        padding: 0 18px;
-    }
+    .container { padding: 0 18px; }
 
-    .btn {
-        padding: 17px 22px;
-    }
+    .btn { padding: 17px 22px; }
 }
 </style>
 </head>
@@ -497,10 +540,11 @@ footer strong {
                     e confortável.
                 </p>
 
-               <a href="suprema-sem-anuncio.apk" class="btn" download="suprema-sem-anuncio.apk">
-    ⬇ BAIXAR SUPREMA
-</a>
-
+                <a href="suprema-sem-anuncio.apk"
+                   class="btn download-btn"
+                   download="suprema-sem-anuncio.apk">
+                    ⬇ BAIXAR SUPREMA
+                </a>
 
                 <span class="small-text">
                     Disponível para Android
@@ -627,10 +671,12 @@ footer strong {
         <br>
         PLAY SEM ANÚNCIOS.
     </p>
-<a href="./suprema-sem-anuncio.apk" class="btn" download>
-    ⬇ BAIXAR APK AGORA
-</a>
 
+    <a href="suprema-sem-anuncio.apk"
+       class="btn download-btn"
+       download="suprema-sem-anuncio.apk">
+        ⬇ BAIXAR APK AGORA
+    </a>
 
 </section>
 
@@ -644,18 +690,99 @@ footer strong {
     Aplicativo independente. Não afiliado ou endossado pelo YouTube ou Google.
 </footer>
 
-<a
-    class="whatsapp"
-    href="https://wa.me/5592991310087?text=Olá!%20Quero%20informações%20sobre%20o%20SUPREMA."
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="Falar pelo WhatsApp">
+<a class="whatsapp"
+   href="https://wa.me/5592991310087?text=Ol%C3%A1!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20o%20SUPREMA."
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Falar pelo WhatsApp">
     ☎
 </a>
+
+<!-- JANELA APÓS DOWNLOAD -->
+
+<div class="modal-overlay" id="downloadModal">
+    <div class="modal">
+
+        <div class="modal-icon">⬇</div>
+
+        <h2>Download <span>iniciado!</span></h2>
+
+        <p>
+            O SUPREMA está sendo baixado no seu dispositivo.
+            Agora falta pouco para começar!
+        </p>
+
+        <div class="install-steps">
+            <div>✓ <strong>1.</strong> Aguarde o download terminar.</div>
+            <div>✓ <strong>2.</strong> Abra o arquivo APK baixado.</div>
+            <div>✓ <strong>3.</strong> Autorize a instalação, se solicitado.</div>
+            <div>✓ <strong>4.</strong> Instale e abra o SUPREMA.</div>
+        </div>
+
+        <button class="btn" id="openAppBtn">
+            ▶ TENTAR ABRIR SUPREMA
+        </button>
+
+        <button class="btn-secondary" id="closeModal">
+            ENTENDI, VOU INSTALAR
+        </button>
+
+        <p class="modal-note">
+            Se o aplicativo ainda não estiver instalado,
+            conclua primeiro a instalação do APK.
+        </p>
+
+    </div>
+</div>
 
 <script>
 document.getElementById("year").textContent =
     new Date().getFullYear();
+
+const modal = document.getElementById("downloadModal");
+
+const packageName = "org.schabi.newpipe";
+
+// Os dois botões de download abrem a janela de orientação
+document.querySelectorAll(".download-btn").forEach(button => {
+
+    button.addEventListener("click", function() {
+
+        // O download é iniciado pelo próprio link
+        setTimeout(() => {
+            modal.classList.add("active");
+        }, 500);
+
+    });
+
+});
+
+// Tentar abrir o aplicativo Android
+document.getElementById("openAppBtn").addEventListener("click", function() {
+
+    const intentUrl =
+        "intent://#Intent;" +
+        "scheme=suprema;" +
+        "package=" + packageName + ";" +
+        "S.browser_fallback_url=" +
+        encodeURIComponent("https://play.google.com/store/apps/details?id=" + packageName) +
+        ";end";
+
+    window.location.href = intentUrl;
+
+});
+
+// Fechar janela
+document.getElementById("closeModal").addEventListener("click", function() {
+    modal.classList.remove("active");
+});
+
+// Fechar clicando fora
+modal.addEventListener("click", function(event) {
+    if (event.target === modal) {
+        modal.classList.remove("active");
+    }
+});
 </script>
 
 </body>
